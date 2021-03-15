@@ -1,5 +1,5 @@
 
-### This section shows how our application works.
+### This section shows how our application is up and running.
 
 We have deployed our code written in NodeJS and ExpressJS in Heroku. We are connecting to MongoDB to fetch data and load it in our URL. 
 
