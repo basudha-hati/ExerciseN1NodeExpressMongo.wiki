@@ -1,4 +1,4 @@
-### This section shows how our database collection created on MongoDB using MongoDB Atlas.
+### This section shows our database collection created on MongoDB using MongoDB Atlas.
 
 * > > Screenshot for MongoDB Cluster in MongoDB Atlas
 
