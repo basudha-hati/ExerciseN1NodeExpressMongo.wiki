@@ -2,8 +2,8 @@
 
 * > > Screenshot for MongoDB Cluster in MongoDB Atlas
 
-https://github.com/basudha-hati/ExerciseN1NodeExpressMongo/blob/master/Images/MongodDB-compass.png
+![](https://github.com/basudha-hati/ExerciseN1NodeExpressMongo/blob/master/Images/MongodDB-compass.png)
 
 * > > Screenshot for MongoDB Collection within MongoDB Cluster in MongoDB Atlas
 
-https://github.com/basudha-hati/ExerciseN1NodeExpressMongo/blob/master/Images/MongoDBCollection.png
+![](https://github.com/basudha-hati/ExerciseN1NodeExpressMongo/blob/master/Images/MongoDBCollection.png)
