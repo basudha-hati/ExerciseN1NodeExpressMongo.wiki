@@ -1,4 +1,3 @@
-### Welcome to the Exercise: N1 NodeExpressMongo wiki!
 
 ### This section shows how our application works.
 
