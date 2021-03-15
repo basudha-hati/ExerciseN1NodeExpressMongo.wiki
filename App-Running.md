@@ -4,8 +4,8 @@
 
 We have deployed our code written in NodeJS and ExpressJS in Heroku. We are connecting to MongoDB to fetch data and load it in our URL. 
 
-### Screenshots for our application running on Heroku: https://mongdb-nodejs-express-n1ex.herokuapp.com/db 
-* > > `fig 1 : Application Url`
+* > > Screenshots for our application running on Heroku: https://mongdb-nodejs-express-n1ex.herokuapp.com/db 
+![](https://github.com/basudha-hati/ExerciseN1NodeExpressMongo/blob/master/Images/Heroku-logs.png)
 
 
 
