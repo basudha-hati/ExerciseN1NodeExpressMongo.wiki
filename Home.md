@@ -1,4 +1,4 @@
-## Exercise N1 - Using WebStorm with Git and Heroku and created a NodeJS+Express project
+# Exercise N1 - Using WebStorm with Git and Heroku and created a NodeJS+Express project
 
 ### CS-651 WEB SYSTEMS
 
